@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dashbord</title>
+    <link rel="stylesheet" href="styles/app.css">
+</head>
+
+<body>
+    <div class="flex h-screen bg-gray-50">
+        <aside class="w-64 bg-gray-800 text-white flex flex-col">
+            <div class="p-4 font-bold text-lg border-b border-gray-700">
+                منوی کاربری
+            </div>
+            <nav class="flex-1 overflow-y-auto p-2 space-y-2">
+                <a href="#" class="block px-3 py-2 rounded hover:bg-gray-700">داشبورد</a>
+                <a href="#" class="block px-3 py-2 rounded hover:bg-gray-700">مدیریت کاربران</a>
+                <a href="#" class="block px-3 py-2 rounded hover:bg-gray-700">گزارش‌ها</a>
+                <!-- ... ادامه آیتم‌ها -->
+            </nav>
+            <div class="p-4 border-t border-gray-700 text-sm">
+                خروج از سیستم
+            </div>
+        </aside>
+        <div class="flex flex-col flex-1">
+            <!-- هدر -->
+            <header class="bg-white shadow px-4 py-2 flex justify-between items-center">
+                <div class="flex items-center space-x-2 space-x-reverse">
+                    <button class="p-2 hover:bg-gray-100 rounded">🔔</button>
+                    <button class="p-2 hover:bg-gray-100 rounded">💬</button>
+                    <button class="p-2 hover:bg-gray-100 rounded-full">👤</button>
+                </div>
+                <h1 class="text-lg font-semibold">مدرسه دکتر حسامی</h1>
+            </header>
+
+            <!-- محتوا -->
+            <main class="flex-1 overflow-y-auto p-4 space-y-4">
+                <!-- ردیف اول: کارت‌های آمار -->
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                    <div class="bg-white rounded shadow p-4">اثر عملیاتی</div>
+                    <div class="bg-white rounded shadow p-4">پرداخت‌ها</div>
+                    <div class="bg-white rounded shadow p-4">جمع فروش</div>
+                    <div class="bg-white rounded shadow p-4">فروش کل</div>
+                </div>
+
+                <!-- نمودار میله‌ای -->
+                <div class="bg-white rounded shadow p-4">
+                    نمودار فروش فروشگاه‌ها (Bar chart)
+                </div>
+
+                <!-- نمودار دایره‌ای + لیست -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="bg-white rounded shadow p-4">نمودار دایره‌ای</div>
+                    <div class="bg-white rounded shadow p-4">جدول + نمودار خطی کوچک</div>
+                </div>
+
+                <!-- ردیف بعدی -->
+                <div class="bg-white rounded shadow p-4">
+                    نمودار خطی (Line chart)
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
